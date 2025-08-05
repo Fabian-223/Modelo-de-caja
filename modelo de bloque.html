@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Diseño con Grid, Margin y Display</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #eee;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Contenedor general */
+    .container {
+      display: grid;
+      grid-template-columns: 3fr 1fr; 
+      grid-gap: 15px; 
+      padding: 15px;  
+      margin: 20px;   
+      background: #ddd;
+    }
+
+    /* Encabezado amarillo */
+    .header {
+      grid-column: 1 / 3; 
+      background: gold;
+      height: 150px;
+      display: block;   
+      margin-bottom: 20px; 
+    }
+
+    /* Contenedor rosa */
+    .main {
+      background: deeppink;
+      display: flex;           
+      flex-direction: column;
+      padding: 15px;
+      margin-right: 10px;      
+    }
+
+    /* Fila con las cajas azules */
+    .boxes {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px; 
+    }
+
+    /* Cada caja azul */
+    .box {
+      background: blue;
+      flex: 1;
+      margin: 0 8px;   
+      height: 200px;
+      display: inline-block; 
+    }
+
+    /* Caja verde */
+    .content {
+      background: limegreen;
+      height: 120px;
+      margin: 0 auto; 
+      display: block;
+      width: 90%;     
+    }
+
+    /* Barra celeste */
+    .sidebar {
+      background: deepskyblue;
+      height: 350px;
+      display: inline-block;
+      margin-top: 20px; 
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">Header</div>
+    
+    <div class="main">
+      <div class="boxes">
+        <div class="box">Caja 1</div>
+        <div class="box">Caja 2</div>
+        <div class="box">Caja 3</div>
+      </div>
+      <div class="content">Contenido verde</div>
+    </div>
+    
+    <div class="sidebar">Sidebar</div>
+  </div>
+</body>
+</html>
